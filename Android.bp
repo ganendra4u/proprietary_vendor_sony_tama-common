@@ -17277,6 +17277,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libsomc_chokoballcmn.so",
             ],
             shared_libs: [
+                "libtama_camera_egl",
                 "libsomc_chokoballpal",
                 "libOpenCL",
                 "liblog",
